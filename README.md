@@ -8,7 +8,7 @@ A clean, minimal task management app built with React Native, Expo, and TypeScri
 - Mark tasks as complete or incomplete
 - Filter by All / Active / Completed
 - Tasks persist across app restarts via AsyncStorage
-- Empty task validation with inline error feedback
+- Empty task validation
 - Empty state handling per filter
 
 ## Setup
